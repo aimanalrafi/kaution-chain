@@ -1,0 +1,327 @@
+{
+  "preamble": {
+    "title": "aiken-lang/kaution",
+    "description": "Aiken contracts for project 'aiken-lang/kaution'",
+    "version": "0.0.0",
+    "plutusVersion": "v3",
+    "compiler": {
+      "name": "Aiken",
+      "version": "v1.1.19+e525483"
+    },
+    "license": "Apache-2.0"
+  },
+  "validators": [
+    {
+      "title": "deposit.rent_deposit.spend",
+      "datum": {
+        "title": "datum_opt",
+        "schema": {
+          "$ref": "#/definitions/deposit~1DepositDatum"
+        }
+      },
+      "redeemer": {
+        "title": "redeemer",
+        "schema": {
+          "$ref": "#/definitions/deposit~1Redeemer"
+        }
+      },
+      "compiledCode": "59036e01010029800aba2aba1aba0aab9faab9eaab9dab9a488888896600264653001300800198041804800cc0200092225980099b8748008c01cdd500144c8cc88cc8966002600660186ea8022264b30013012001899192cc004c0180062b3001301037540050058b20228acc004cdc3a40040031323259800980b001401e2c8098dd6980a00098081baa0028b201c4038601c6ea8004c0440062c8078c034dd500445900b0acc004c004c028dd5001466002601c60166ea800a601c60166ea801a4464b30013004300d37540031323233001001375860266028602860286028602860286028602860206ea8014896600200314a115980099b8f375c602800200714a31330020023015001403c8090dd7180898071baa0018a5040306020601a6ea80064601e602060200032300f301000191807980818081808000a44444464b300130083011375400d159800acc004cc01402cc054c048dd5003c4cc01402cc00cc048dd5003c52820208cc00402e602a60246ea801e6eb4c008c048dd5003a0028a5040411323259800acc004cdc4240000051337120046eb4c010c050dd5004c52820248acc00566002b30013300700d30173014375401313300700d30053014375401314a080922946264b3001300b3014375400313300800e30183015375400314a08098c018c050dd5004a0248acc006600201b300530143754013002400d15980099b88480000063300100d980b980a1baa009800a0068a51404914a08092294101245282024337026eb4c00cc04cdd50040009bad30153012375400c8080888cdc4800994c00400664660020026eb0c020c058dd5002912cc004006297ae0899912cc004cdd7980e180c9baa00200789980d80119802002000c4cc010010005017180d000980d800a030a400080088896600200510018cc00400e6036005337000026466446600400400244b3001001801c4c8cc896600266e452201000028acc004cdc7a441000028800c01901b44cc014014c08401101b1bae301a001375a6036002603a00280d8c8c8cc004004dd59805980d1baa301d0052259800800c00e2646644b3001337229101000028acc004cdc7a441000028800c01901c44cc014014c08801101c1bae301b00137566038002603c00280e052f5bded8c029000200640608b2012300e003300c300d001370e900018041baa0028b200c180400098019baa0088a4d1365640041",
+      "hash": "d30b439e03056e71cb72e383f25d3718b9e3dcec9af2edeff2b9112b"
+    },
+    {
+      "title": "deposit.rent_deposit.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "compiledCode": "59036e01010029800aba2aba1aba0aab9faab9eaab9dab9a488888896600264653001300800198041804800cc0200092225980099b8748008c01cdd500144c8cc88cc8966002600660186ea8022264b30013012001899192cc004c0180062b3001301037540050058b20228acc004cdc3a40040031323259800980b001401e2c8098dd6980a00098081baa0028b201c4038601c6ea8004c0440062c8078c034dd500445900b0acc004c004c028dd5001466002601c60166ea800a601c60166ea801a4464b30013004300d37540031323233001001375860266028602860286028602860286028602860206ea8014896600200314a115980099b8f375c602800200714a31330020023015001403c8090dd7180898071baa0018a5040306020601a6ea80064601e602060200032300f301000191807980818081808000a44444464b300130083011375400d159800acc004cc01402cc054c048dd5003c4cc01402cc00cc048dd5003c52820208cc00402e602a60246ea801e6eb4c008c048dd5003a0028a5040411323259800acc004cdc4240000051337120046eb4c010c050dd5004c52820248acc00566002b30013300700d30173014375401313300700d30053014375401314a080922946264b3001300b3014375400313300800e30183015375400314a08098c018c050dd5004a0248acc006600201b300530143754013002400d15980099b88480000063300100d980b980a1baa009800a0068a51404914a08092294101245282024337026eb4c00cc04cdd50040009bad30153012375400c8080888cdc4800994c00400664660020026eb0c020c058dd5002912cc004006297ae0899912cc004cdd7980e180c9baa00200789980d80119802002000c4cc010010005017180d000980d800a030a400080088896600200510018cc00400e6036005337000026466446600400400244b3001001801c4c8cc896600266e452201000028acc004cdc7a441000028800c01901b44cc014014c08401101b1bae301a001375a6036002603a00280d8c8c8cc004004dd59805980d1baa301d0052259800800c00e2646644b3001337229101000028acc004cdc7a441000028800c01901c44cc014014c08801101c1bae301b00137566038002603c00280e052f5bded8c029000200640608b2012300e003300c300d001370e900018041baa0028b200c180400098019baa0088a4d1365640041",
+      "hash": "d30b439e03056e71cb72e383f25d3718b9e3dcec9af2edeff2b9112b"
+    }
+  ],
+  "definitions": {
+    "ByteArray": {
+      "dataType": "bytes"
+    },
+    "Int": {
+      "dataType": "integer"
+    },
+    "Option$Int": {
+      "title": "Option",
+      "anyOf": [
+        {
+          "title": "Some",
+          "description": "An optional value.",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/Int"
+            }
+          ]
+        },
+        {
+          "title": "None",
+          "description": "Nothing.",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": []
+        }
+      ]
+    },
+    "Option$cardano/address/Address": {
+      "title": "Option",
+      "anyOf": [
+        {
+          "title": "Some",
+          "description": "An optional value.",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/cardano~1address~1Address"
+            }
+          ]
+        },
+        {
+          "title": "None",
+          "description": "Nothing.",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": []
+        }
+      ]
+    },
+    "Option$cardano/address/StakeCredential": {
+      "title": "Option",
+      "anyOf": [
+        {
+          "title": "Some",
+          "description": "An optional value.",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/cardano~1address~1StakeCredential"
+            }
+          ]
+        },
+        {
+          "title": "None",
+          "description": "Nothing.",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": []
+        }
+      ]
+    },
+    "aiken/crypto/ScriptHash": {
+      "title": "ScriptHash",
+      "dataType": "bytes"
+    },
+    "aiken/crypto/VerificationKeyHash": {
+      "title": "VerificationKeyHash",
+      "dataType": "bytes"
+    },
+    "cardano/address/Address": {
+      "title": "Address",
+      "description": "A Cardano `Address` typically holding one or two credential references.\n\n Note that legacy bootstrap addresses (a.k.a. 'Byron addresses') are\n completely excluded from Plutus contexts. Thus, from an on-chain\n perspective only exists addresses of type 00, 01, ..., 07 as detailed\n in [CIP-0019 :: Shelley Addresses](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0019/#shelley-addresses).",
+      "anyOf": [
+        {
+          "title": "Address",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "payment_credential",
+              "$ref": "#/definitions/cardano~1address~1PaymentCredential"
+            },
+            {
+              "title": "stake_credential",
+              "$ref": "#/definitions/Option$cardano~1address~1StakeCredential"
+            }
+          ]
+        }
+      ]
+    },
+    "cardano/address/Credential": {
+      "title": "Credential",
+      "description": "A general structure for representing an on-chain `Credential`.\n\n Credentials are always one of two kinds: a direct public/private key\n pair, or a script (native or Plutus).",
+      "anyOf": [
+        {
+          "title": "VerificationKey",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            }
+          ]
+        },
+        {
+          "title": "Script",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1ScriptHash"
+            }
+          ]
+        }
+      ]
+    },
+    "cardano/address/PaymentCredential": {
+      "title": "PaymentCredential",
+      "description": "A general structure for representing an on-chain `Credential`.\n\n Credentials are always one of two kinds: a direct public/private key\n pair, or a script (native or Plutus).",
+      "anyOf": [
+        {
+          "title": "VerificationKey",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            }
+          ]
+        },
+        {
+          "title": "Script",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1ScriptHash"
+            }
+          ]
+        }
+      ]
+    },
+    "cardano/address/StakeCredential": {
+      "title": "StakeCredential",
+      "description": "Represent a type of object that can be represented either inline (by hash)\n or via a reference (i.e. a pointer to an on-chain location).\n\n This is mainly use for capturing pointers to a stake credential\n registration certificate in the case of so-called pointer addresses.",
+      "anyOf": [
+        {
+          "title": "Inline",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/cardano~1address~1Credential"
+            }
+          ]
+        },
+        {
+          "title": "Pointer",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "title": "slot_number",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "transaction_index",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "certificate_index",
+              "$ref": "#/definitions/Int"
+            }
+          ]
+        }
+      ]
+    },
+    "deposit/Action": {
+      "title": "Action",
+      "anyOf": [
+        {
+          "title": "ReleaseToTenant",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": []
+        },
+        {
+          "title": "PayoutToLandlord",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "title": "claim",
+              "$ref": "#/definitions/Int"
+            }
+          ]
+        }
+      ]
+    },
+    "deposit/ContractMetadata": {
+      "title": "ContractMetadata",
+      "anyOf": [
+        {
+          "title": "ContractMetadata",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "contract_identifier",
+              "$ref": "#/definitions/ByteArray"
+            },
+            {
+              "title": "lease_start",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "lease_end",
+              "$ref": "#/definitions/Option$Int"
+            }
+          ]
+        }
+      ]
+    },
+    "deposit/DepositDatum": {
+      "title": "DepositDatum",
+      "anyOf": [
+        {
+          "title": "DepositDatum",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "tenant",
+              "$ref": "#/definitions/cardano~1address~1Address"
+            },
+            {
+              "title": "landlord",
+              "$ref": "#/definitions/cardano~1address~1Address"
+            },
+            {
+              "title": "arbiter",
+              "$ref": "#/definitions/Option$cardano~1address~1Address"
+            },
+            {
+              "title": "amount",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "contract_info",
+              "$ref": "#/definitions/deposit~1ContractMetadata"
+            }
+          ]
+        }
+      ]
+    },
+    "deposit/Redeemer": {
+      "title": "Redeemer",
+      "anyOf": [
+        {
+          "title": "Redeemer",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "action",
+              "$ref": "#/definitions/deposit~1Action"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
